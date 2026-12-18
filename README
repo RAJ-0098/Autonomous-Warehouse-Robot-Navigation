@@ -1,0 +1,43 @@
+# Autonomous Warehouse Robot Navigation
+
+A Python-based simulation of an autonomous warehouse robot that navigates through a structured warehouse environment using intelligent pathfinding and simulated sensor perception.
+
+## Features
+
+- **A* Pathfinding:** Calculates an efficient path between the starting position and destination.
+- **Warehouse Simulation:** Models a 20 × 16 grid-based warehouse environment with storage racks.
+- **360° LiDAR Simulation:** Simulates environmental sensing and obstacle detection.
+- **SKU Classification:** Uses a Decision Tree classifier to categorize warehouse items.
+- **Visualization:** Displays robot navigation and warehouse environment using Matplotlib.
+
+## Technology Stack
+
+- Python
+- NumPy
+- OpenCV
+- Matplotlib
+- Scikit-learn
+
+## Project Highlights
+
+- Implemented grid-based autonomous navigation.
+- Achieved a simulated route of 22 cells with a path cost of approximately 23.485.
+- Developed a machine learning model for SKU classification.
+- Integrated path planning, simulated sensing and classification into one simulation workflow.
+
+## How to Run
+
+1. Clone the repository.
+2. Install dependencies.
+3. Run the main Python script.
+
+```bash
+pip install numpy matplotlib opencv-python scikit-learn
+python main.py
+```
+
+*Note: Replace `main.py` with the actual entry-point filename if different.*
+
+## Project Type
+
+Autonomous Robotics | Path Planning | Computer Vision | Machine Learning
